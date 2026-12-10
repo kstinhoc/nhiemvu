@@ -121,7 +121,7 @@
   <div id="loginScreen">
     <div class="login-card">
       <div class="text-center mb-3">
-        <h4 class="fw-bold text-primary mb-1">ĐẢNG ỦY XÃ QUẢNG NINH</h4>
+        <h4 class="fw-bold text-primary mb-1">ĐẢNG ỦY XÃ DEMO</h4>
         <div class="text-secondary">Hệ thống Quản lý Nhiệm vụ</div>
       </div>
       <div id="loginChecking" class="text-center py-4">
@@ -160,7 +160,7 @@
   <div class="sidebar d-none d-md-block">
     <div class="text-center mb-3 px-3">
       <h4 class="text-warning fw-bold mb-0">ĐẢNG ỦY XÃ</h4>
-      <h4 class="text-warning fw-bold mb-0">QUẢNG NINH</h4>
+      <h4 class="text-warning fw-bold mb-0">DEMO</h4>
       <small class="text-light fs-6">Hệ thống Quản lý Nhiệm vụ</small>
     </div>
 
@@ -2276,9 +2276,9 @@
         return '<div class="col-6 col-md-4"><div class="form-check"><input class="form-check-input word-col-chk" type="checkbox" value="' + c.k +
           '" id="wd_' + c.k + '"' + (dsCot.indexOf(c.k) >= 0 ? ' checked' : '') + '><label class="form-check-label" for="wd_' + c.k + '">' + esc(c.nhan) + '</label></div></div>';
       }).join('');
-      $('wordCoQuan1').value = cf.coQuan1 || 'ĐẢNG ỦY XÃ QUẢNG NINH';
+      $('wordCoQuan1').value = cf.coQuan1 || 'ĐẢNG ỦY XÃ DEMO';
       $('wordCoQuan2').value = cf.coQuan2 || 'VĂN PHÒNG';
-      $('wordDiaDanh').value = cf.diaDanh || 'Quảng Ninh';
+      $('wordDiaDanh').value = cf.diaDanh || 'DEMO';
       $('wordNgayHomNay').checked = !!cf.ngayHomNay;
       $('wordPhuDe').value = cf.phuDe || 'tình hình thực hiện nhiệm vụ';
       $('wordGhiChuDau').value = '(' + ($('listTitle').textContent || 'Danh sách nhiệm vụ') + '; số liệu tính đến ngày ' + dinhDangNgayVN(serverDateStr) + ')';
@@ -2464,7 +2464,7 @@
       const ch = {
         cot: cot,
         coQuan1: ($('wordCoQuan1').value || '').trim(), coQuan2: ($('wordCoQuan2').value || '').trim(),
-        diaDanh: ($('wordDiaDanh').value || '').trim() || 'Quảng Ninh', ngayHomNay: $('wordNgayHomNay').checked,
+        diaDanh: ($('wordDiaDanh').value || '').trim() || 'DEMO', ngayHomNay: $('wordNgayHomNay').checked,
         phuDe: $('wordPhuDe').value || '', ghiChuDau: ($('wordGhiChuDau').value || '').trim(),
         tongHop: $('wordTongHop').checked, chiaNhom: $('wordChiaNhom').checked
       };
